@@ -1,0 +1,2 @@
+Welcome to the POS wiki!
+WELCOME TO GRANDMASTER'S POINT OF SALE
